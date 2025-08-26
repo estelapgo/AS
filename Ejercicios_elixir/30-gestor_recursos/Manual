@@ -1,0 +1,10 @@
+elixirc gesDistNova.ex
+iex --sname nodo_gestor
+Gestor.start([:recurso1, :recurso2, :recurso3])
+
+Otro terminal(1 por cada cliente)
+iex --snamnodo_cliente
+Node.connect(:"nodo_gestor@mi-maquina") "el nombre que aparece en el terminal del gestor entre < >"
+EN mi caso:Node.connect(:"nodo_gestor@oem-IdeaPad-5-14ITL05")
+ahora desde el cliente:
+Cliente.alloc()  , release(:recursox), avail....
